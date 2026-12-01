@@ -11,10 +11,16 @@
 ## In review
 - Pull request 5: LICENSE (MIT), .gitignore, pull request and issue templates
 - Pull request 6: `start.sh` / `stop.sh` skeletons, `Dockerfile` skeleton, minimal C++ `main.cpp` + CMake
+- Pull request 8: GitHub Actions CI workflow (planned for Week 3, started early)
+
+## Checked in GitHub Actions (Ubuntu 24.04)
+- shellcheck reports no issues
+- C++ project builds with warnings treated as errors
+- Docker image builds and runs
+- start.sh twice and stop.sh once (skeletons only print TODO steps)
 
 ## Still open
-- Development environment: Ubuntu, Docker, g++, CMake, libpqxx, shellcheck
-- shellcheck run, CMake build and docker build
+- Local development environment: Ubuntu, Docker, g++, CMake, libpqxx, shellcheck
 - Docker Hub link
 
 ## Decisions
